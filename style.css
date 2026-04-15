@@ -1,0 +1,46 @@
+.devo{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+     animation-name: size;
+    animation-duration: 3s;
+    animation-iteration-count: infinite; 
+}
+@keyframes size{
+    0%{
+        background-color: blue;
+        width: 0px;
+    }
+    25%{
+        background-color: blueviolet;
+        width: 25px; 
+    }
+    50%{
+        background-color: red;
+        width: 50px;
+    }
+    75%{
+        background-color: rgb(56, 129, 7);
+        width: 75px;
+    }
+    100%{
+        background-color: rgb(9, 63, 145);
+        width: 100%;
+    }
+}
+
+@media (min-width:0px) and (max-width:400px){
+    .devo{
+        background-color: blueviolet;
+    }
+}
+@media (min-width:401px) and (max-width:800px){
+    .devo{
+        background-color: green;
+    }
+}
+@media (min-width:801px) and (max-width:1200px){
+    .devo{
+        background-color: rgb(223, 169, 43);
+    }
+}
